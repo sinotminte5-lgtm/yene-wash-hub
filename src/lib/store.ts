@@ -200,7 +200,7 @@ export function createOrder(input: {
   const s = state.session;
   if (!s || s.role !== "customer") throw new Error("Not signed in as customer");
   const provider = state.providers.find((p) => p.id === input.providerId);
-  const hub = state.hubs.find((h) => h.id === input.hubId ?? "");
+  const hub = input.hubId ? state.hubs.find((h) => h.id === input.hubId) : null;
   const { subtotal, commission } = priceFor(input.items);
   const order: Order = {
     id: `YW-${Date.now().toString().slice(-6)}`,
