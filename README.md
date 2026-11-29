@@ -1,6 +1,6 @@
 # 🧺 Yene-Wash
 
-## Digital Laundry Marketplace Platform
+## Digital Laundry Marketplace Platform Dashboard
 
 <img width="1462" height="727" alt="image" src="https://github.com/user-attachments/assets/71adac9f-6b64-44ce-a204-987683f56243" />
 
